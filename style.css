@@ -1,0 +1,276 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f8f5;
+    color: #26352d;
+}
+
+/* Navigation Bar */
+
+header {
+    background-color: #172b22;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+}
+
+.logo span {
+    color: #a8e063;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #a8e063;
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #e2f0dc, #f7f8f4);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h3 {
+    color: #527c43;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #527c43;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #263d2c;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #527c43;
+}
+
+/* About Section */
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2,
+.skills h2,
+.goals h2,
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #315a38;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Skills Section */
+
+.skills {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #edf3e9;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-box {
+    background-color: white;
+    width: 200px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+}
+
+.skill-box h3 {
+    color: #527c43;
+    margin-bottom: 12px;
+}
+
+.skill-box p {
+    line-height: 1.5;
+}
+
+/* Career Goal Section */
+
+.goals {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.goals h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.goals p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Contact Section */
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #263d2c;
+    color: white;
+}
+
+.contact h2 {
+    color: #a8e063;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+/* Footer */
+
+footer {
+    background-color: #172b22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .skill-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill-box {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .about h2,
+    .skills h2,
+    .goals h2,
+    .contact h2 {
+        font-size: 26px;
+    }
+}
